@@ -17,6 +17,6 @@ SSD Inception
 500 new for Test (one group from GOOGLE and another from my own) .
 mAp, Precision and Recall
 Plot Precision vs Recall (x vs y)
+https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/evaluation_protocols.md
 
-4)
 
