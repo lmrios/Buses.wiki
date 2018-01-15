@@ -15,8 +15,9 @@ SSD Inception
 
 4) Evaluation (eval.py)
 500 new for Test (one group from GOOGLE and another from my own) .
-mAp, Precision and Recall
-Plot Precision vs Recall (x vs y)
 https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/evaluation_protocols.md
+a) mAp
+b) intersection-over-union (IoU) default 0.5
+c) Plot Precision vs Recall (x vs y) for all clases and for each class (there should be an script) 
 
 
