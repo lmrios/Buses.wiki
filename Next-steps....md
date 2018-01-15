@@ -11,7 +11,12 @@ Define arquiteture
 SSD Mobile
 SSD Inception
 
-3) Train the CNN. 70% and 30% Train and Validation (note: Validation is subset of Train). 500 new for Test (one group from GOOGLE and another from my own) .
+3) Train the CNN. 70% and 30% Train and Validation (note: Validation is subset of Train). 
 
+4) Evaluation (eval.py)
+500 new for Test (one group from GOOGLE and another from my own) .
+mAp, Precision and Recall
+Plot Precision vs Recall (x vs y)
 
+4)
 
